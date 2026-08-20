@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: backend-mvc
+
+# SseEmitter 默认超时较短；演示里显式设置 timeout，这里仅作兜底说明
+logging:
+  level:
+    com.example.ssemvc: INFO
